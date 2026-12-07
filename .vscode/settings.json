@@ -1,4 +1,13 @@
 {
+  "http.proxySupport": "override",
+  "http.systemCertificates": true,
+  "http.proxyStrictSSL": true,
+  "http.proxyAuthorization": null,
+  "http.noProxy": [],
+  "http.proxy": "",
+  "security.workspace.trust.enabled": true
+}
+{
 	// --- Chat ---
 	"inlineChat.affordance": "editor",
 	"chat.tools.terminal.autoApprove": {
@@ -151,7 +160,7 @@
 	// --- GitHub ---
 	"githubPullRequests.experimental.createView": true,
 	"githubPullRequests.assignCreated": "${user}",
-	"githubPullRequests.defaultMergeMethod": "squash",
+	"githubPullRequests.defaultMergeMethod": "merge",
 	"githubPullRequests.ignoredPullRequestBranches": [
 		"main"
 	],
