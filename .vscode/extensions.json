@@ -10,4 +10,12 @@
 		"ms-vscode.ts-customized-language-service",
 		"connor4312.esbuild-problem-matchers"
 	]
+{
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "golang.go",
+    "ms-vscode.vscode-json",
+    "redhat.vscode-yaml"
+  ]
+}
 }
