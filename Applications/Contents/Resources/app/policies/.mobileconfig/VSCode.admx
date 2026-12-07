@@ -1,0 +1,8 @@
+<key>AllowedExtensions</key>
+<string>{"microsoft": true, "github": true}</string>
+<key>UpdateMode</key>
+<string>start</string>
+<key>EnableFeedback</key>
+<true/>
+<key>TelemetryLevel</key>
+<string>off</string>
