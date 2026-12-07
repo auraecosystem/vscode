@@ -1,0 +1,28 @@
+/*---------------------------------------------------------------------------------------------
+*  Copyright (c) Microsoft Corporation. All rights reserved.
+*  Licensed under the MIT License. See License.txt in the project root for license information.
+*--------------------------------------------------------------------------------------------*/
+
+import * as eslint from 'eslint';
+
+export = new class YourRuleName implements eslint.Rule.RuleModule {
+
+    readonly meta: eslint.Rule.RuleMetaData = {
+        messages: {
+            customMessageName: 'message text shown in errors/warnings',
+        },
+        schema: false,
+    };
+
+    create(context: eslint.Rule.RuleContext): eslint.Rule.RuleListener {
+        return {
+            [SELECTOR]: (node: any) => {
+                // Report errors if needed
+                return context.report({
+                    node,
+                    messageId: 'customMessageName'
+                });
+            }
+        };
+    }
+};
